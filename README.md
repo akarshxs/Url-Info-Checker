@@ -43,16 +43,16 @@ Built for educational & security research purposes.
 
 Install dependencies:
 
-```bash
-pip install pyTelegramBotAPI requests beautifulsoup4
-⚙️ Setup
+## bash
+```pip install pyTelegramBotAPI requests beautifulsoup4```
+## ⚙️ Setup
 
 BOT_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN"
 ADMIN_ID = YOUR_TELEGRAM_ID
 Run the bot:
 
 python bot.py
-📂 Bulk Scan (TXT File)
+## 📂 Bulk Scan (TXT File)
 Send a .txt file containing URLs like:
 
 example.com
@@ -60,16 +60,16 @@ google.com
 shopify.com
 The bot will return a result.txt with full analysis.
 
-⚠️ Disclaimer
+## ⚠️ Disclaimer
 This project is for educational & security research purposes only.
 Do NOT use it for illegal or unethical activities.
 
-👨‍💻 Developer
+## 👨‍💻 Developer
 Akarsh (akarshxs)
 Telegram: @Akarshxd
 GitHub: https://github.com/akarshxs
 
-⭐ If you like this project, don’t forget to star the repo!
+## ⭐ If you like this project, don’t forget to star the repo!
 
 
 ---
