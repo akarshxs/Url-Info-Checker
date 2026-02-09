@@ -2,8 +2,8 @@ import telebot, requests, re, os, socket, random, json
 from bs4 import BeautifulSoup
 
 # ================== CONFIG ==================
-BOT_TOKEN = "7500596128:AAGaT2OipZCktPEGHzLhYcKQNG9CZihUrxg"
-ADMIN_ID = 8167564963
+BOT_TOKEN = "bot token here"
+ADMIN_ID = 8100000000
 USERS_FILE = "authorized_users.json"
 
 bot = telebot.TeleBot(BOT_TOKEN, parse_mode="HTML")
@@ -369,3 +369,4 @@ STATUS CODE: {data['status_code']}
 # ---------- RUN ----------
 print("🤖 Bot running...")
 bot.infinity_polling()
+
